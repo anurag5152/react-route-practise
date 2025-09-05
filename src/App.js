@@ -1,25 +1,23 @@
 import logo from './logo.svg';
 import './App.css';
-
+import { useNavigate } from 'react-router-dom';
 function App() {
+  const navigate = useNavigate()
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <p>
+        Hii, click below to go to "next page"
+      </p>
+      <div>
+        <button onClick={()=> navigate('/next')} className='border border-black rounded-2xl bg-[#FF0000] text-white py-4 px-4'>
+          Click here now
+        </button>
+      </div>
     </div>
   );
+}
+function app(){
+  
 }
 
 export default App;
